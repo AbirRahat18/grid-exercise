@@ -1,0 +1,73 @@
+
+.purple-100{color:hsl(254, 88%, 90%) ;}
+
+.purple-500{color:hsl(256, 67%, 59%);}
+
+.yellow-100{color: hsl(31, 66%, 93%);}
+
+.yellow-500{color: hsl(39, 100%, 71%);}
+
+.White{background-color:hsl(0, 0%, 100%) ;} 
+
+.Black{background-color: hsl(0, 0%, 7%);}
+body{background-color: hsl(20, 60%, 96%);}
+.container{display: grid; grid-template-columns: repeat(12 , 1fr); grid-template-rows: repeat(4,1fr);  max-width: 1440px; margin: 0 auto; gap: 30px; }
+
+.grid{ border-radius: 10px;}
+
+#grid-1{ grid-column: span 3; grid-row: span 2 ;padding: 50px 20px; background-color:  hsl(31, 66%, 93%);
+}
+.title{text-align:justify; font-family: Times, serif;font-weight:800;  margin-left: 1.5rem; font-size: 30px;color: black; }
+
+.grid-1-img{width: 100%;}
+
+#grid-2{ background-color: hsl(256, 67%, 59%);
+     grid-column:  span 6; grid-row: span 2;}
+
+#grid-3{background-color: hsl(254, 88%, 90%); grid-column:  span 3; grid-row: span 3;}
+
+#grid-4{background-color: hsl(39, 100%, 71%); grid-column: span 3; grid-row: span 2 ; }
+
+#grid-5{background-color:hsl(0, 0%, 100%) ; grid-column: span 3 ;  }
+
+#grid-6{background-color:hsl(39, 100%, 71%); grid-column:  span 3; }
+
+#grid-7{background-color:hsl(0, 0%, 100%); grid-column: span 3 ;}
+
+#grid-8{background-color: hsl(256, 67%, 59%); grid-column: span 6;}
+
+@media screen and (max-width:976px) {
+    
+     #grid-1{grid-column: span 6; padding: 20px 20px; order: 2;}
+
+    .grid-1-img{width: 100%;}
+
+    #grid-2{grid-column: span 12;order: 1;}
+
+    #grid-3{grid-column: span 6; order: 3;grid-row: span 4;}
+
+    #grid-4{grid-column: span 6;order: 4; }
+
+    #grid-5{grid-column: span 4; order: 7;}
+
+    #grid-6{grid-column: span 4;order: 8; }
+
+    #grid-7{grid-column: span 4; order: 9;}
+
+    #grid-8{grid-column: span 12;order: 10; }
+}
+
+@media screen and (max-width:756px) {
+    #grid-1{grid-column: span 6; padding: 20px 20px;}
+    .grid-1-img{width: 100%;}
+
+    #grid-2{grid-column: span 12;order: 6;}
+
+    #grid-3{grid-column: span 6; order: 7;}
+    #grid-4{grid-column: span 6; }
+    #grid-5{grid-column: span 4; order: 7;}
+    #grid-6{grid-column: span 4;order: 8; }
+    #grid-7{grid-column: span 4; order: 9;}
+    #grid-8{grid-column: span 12;order: 10; }
+}
+

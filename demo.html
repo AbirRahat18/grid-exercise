@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transition Behavior Demo</title>
+  <style>
+    body {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+     
+    }
+
+    .box {
+      width: 150px;
+      height: 150px;
+      background: tomato;
+      margin-bottom: 10px;
+      transition-property: all;
+      transition-duration: 1s;
+      
+    }
+
+    /* With default (normal) behavior */
+    .normal .box {
+      transition-behavior: normal;
+    }
+
+    /* With allow-discrete behavior */
+    .allow .box {
+      transition-behavior: allow-discrete;
+    }
+
+    /* Hover effect to hide */
+    .container:hover .box {
+      opacity: 50%;
+      
+    }
+  </style>
+</head>
+<body>
+  <div class="container normal">
+    <div class="box"></div>
+    <p><b>Normal</b><br>(display সাথে সাথেই snap করে)</p>
+  </div>
+
+  <div class="container allow">
+    <div class="box"></div>
+    <p><b>Allow-Discrete</b><br>(display শেষে বদলায়)</p>
+  </div>
+
+  <div style="content-visibility:auto; height:300px; background:lightblue; margin-bottom:20px;">
+  আমি যখন viewport এ আসবো তখনই render হবো ✅
+</div>
+
+<div style="content-visibility:auto; height:300px; background:lightgreen; margin-bottom:20px;">
+  আমি নিচে আছি, তাই প্রথমে render হবো না।
+</div>
+
+</body>
+</html>

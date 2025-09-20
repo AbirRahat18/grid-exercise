@@ -1,0 +1,47 @@
+.container{display: grid; border-radius: 10px; gap: 10px;
+grid-template-columns: repeat(auto-fit ,minmax(300px , 1fr));border: hsla(0, 68%, 47%, 0.817); justify-content: center; max-width: 1440px; margin:  0 auto; }
+ 
+.wrap{text-align: center; align-self: center; color: white; padding: 20px 10px;border-radius: 10px; transition:all ;transition-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1);transition-behavior: allow-discrete;}
+
+.wrap:hover {
+  transform: scale(1.05);
+}
+
+#grid-1{background-color: hsl(177, 38%, 50%);}
+
+#grid-2{ background-color: hsl(256, 67%, 59%);}
+
+#grid-3{background-color: hsl(254, 88%, 90%);}
+
+#grid-4{background-color: hsl(39, 100%, 71%);}
+
+#grid-5{background-color:hsla(281, 87%, 38%, 0.863) ; }
+
+#grid-6{background-color:hsl(39, 100%, 71%);}
+
+#grid-7{background-color:hsl(153, 58%, 44%); }
+
+#grid-8{background-color: hsl(257, 75%, 9%);}
+
+#grid-9{background-color: hsl(48, 47%, 40%);}
+
+#grid-10{background-color: hsl(332, 81%, 41%);}
+
+#grid-11{background-color: hsl(143, 66%, 38%);}
+
+#grid-12{background-color: hsla(72, 62%, 49%, 0.673);}
+
+#grid-13{background-color: hsla(0, 98%, 51%, 0.617);}
+
+#grid-14{background-color: hsla(26, 84%, 42%, 0.783);}
+
+#grid-15{background-color: hsla(22, 93%, 47%, 0.769);}
+
+#grid-16{background-color: hsl(83, 85%, 44%);}
+
+#grid-17{background-color: hsl(207, 83%, 26%);}
+
+#grid-18{background-color: hsl(146, 84%, 15%);}
+
+
+
